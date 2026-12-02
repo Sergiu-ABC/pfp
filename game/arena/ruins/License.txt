@@ -1,0 +1,9 @@
+Ultimate Modular Ruins Pack - Quaternius (August 2021)
+Pack page: https://quaternius.com/packs/ultimatemodularruins.html
+License stated on the page: CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Files used here (FBX, unmodified): Rail_Straight.fbx, Wall_ArchRound.fbx, Wall_Double_Broken.fbx, Statue_Fox.fbx.
+Downloaded 2026-11-26 from the pack's Google Drive folder linked on the page (FBX subfolder).
+The pack's own License.txt could not be fetched (Google Drive answered "Quota exceeded");
+the license above is the one shown on the pack page.

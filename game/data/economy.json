@@ -1,0 +1,38 @@
+{
+ "overrides": {},
+ "match": {
+  "realBots": true,
+  "startShop": "drawn",
+  "planningSeconds": 30,
+  "resultSeconds": 5
+ },
+ "synergy": {"botBonus": 0.15},
+ "itemPrefs": {
+  "guard": {"components": ["scoica", "pana", "picatura", "ac", "cremene"], "items": ["carapace", "scoarta", "mantie", "boaba", "roua"]},
+  "striker": {"components": ["ac", "pana", "cremene", "picatura", "scoica"], "items": ["colt", "lama", "dinte", "gheara", "taciune"]},
+  "channeler": {"components": ["cremene", "picatura", "pana", "scoica", "ac"], "items": ["cremenevie", "izvor", "floare", "perla", "ghinda", "taciune"]},
+  "styles": {"economie": ["picatura", "scoica", "cremene", "pana", "ac"], "reroll": ["pana", "ac", "cremene", "scoica", "picatura"], "nivel": ["scoica", "cremene", "ac", "picatura", "pana"]},
+  "combineBonus": 120, "slotPenalty": 25, "roleWeight": 8
+ },
+ "v1": {
+  "rules": {
+   "poolSize": {"1": 32, "2": 27, "3": 22, "4": 18, "5": 12},
+   "roundDamage": {"base": -1, "perStage": 2, "perSurvivor": 1},
+   "streakBonuses": [{"min": 2, "bonus": 1}, {"min": 5, "bonus": 1}, {"min": 6, "bonus": 1}],
+   "liveShop": true,
+   "shopOdds": {"1": [75, 25, 0, 0, 0], "2": [75, 25, 0, 0, 0]},
+   "levelXp": {"1": 2, "2": 2}
+  },
+  "bots": {
+   "economie": {"benchKeep": 3, "pairSellFromStage": 3, "probeFreeBench": 5},
+   "reroll": {"benchKeep": 3, "pairSellFromStage": 3, "probeFreeBench": 5},
+   "nivel": {"levelFloor": 40, "benchKeep": 3, "pairSellFromStage": 3}
+  }
+ },
+ "neutral": {"unitsOverStage": 2, "rankBonus": 0},
+ "bots": {
+  "economie": {"interest": true, "reserveMax": 50, "levelFloor": 50, "levelCapOffset": null, "rerollAbove": 50, "rerollKeep": 0, "maxRolls": 12, "probe": true, "probeFreeBench": 3, "lockPairs": 2, "sellFromStage": 3, "sellBelowCost": 3},
+  "reroll": {"interest": true, "reserveMax": 20, "levelFloor": 0, "levelCapOffset": 2, "rerollAbove": 0, "rerollKeep": 3, "maxRolls": 12, "probe": true, "probeFreeBench": 3, "lockPairs": 2, "sellFromStage": 3, "sellBelowCost": 3},
+  "nivel": {"interest": false, "spendFromRound": 0, "earlyReserve": 0, "levelFloor": 10, "levelCapOffset": null, "rerollFromLevel": 7, "rerollAbove": 10, "rerollKeep": 0, "maxRolls": 12, "probe": true, "probeFreeBench": 7, "lockPairs": 2, "sellFromStage": 3, "sellBelowCost": 3}
+ }
+}

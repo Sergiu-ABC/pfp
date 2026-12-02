@@ -1,0 +1,23 @@
+[Unit]
+Description=Server online PFP
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pfp
+Group=pfp
+WorkingDirectory=/opt/pfp-server
+ExecStart=/opt/pfp-server/PFP-server.x86_64 --headless -- --server --port=24680 --log=/var/lib/pfp-server/server.log --journals=/var/lib/pfp-server/jurnale
+Restart=on-failure
+RestartSec=3
+# jurnalul curge și în journalctl (stdout); fișierele de mai sus sunt doar pentru păstrare
+StateDirectory=pfp-server
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/pfp-server
+
+[Install]
+WantedBy=multi-user.target

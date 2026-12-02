@@ -1,0 +1,706 @@
+{
+ "_comentariu": "Catalogul însoțitorilor (pasul C1). Formatul: DESIGN.md, „Însoțitorii (pasul C1)”. Modelele sunt Quaternius CC0 (game/LIMITE.md); accesoriile și poza „Ride” vin din tools/generate_companions.py. offset în unități de lume față de osul în repaus, pe axele modelului (x stânga personajului, y sus, z înainte).",
+ "folder": "res://models/insotitori",
+ "companions": {
+  "strajera": {
+   "kind": "human",
+   "model": "woman_medieval.glb",
+   "rotationY": 180,
+   "scale": 0.96,
+   "height": 1.8,
+   "hide": [
+    "Sword"
+   ],
+   "pose": "CharacterArmature|Idle",
+   "palette": {
+    "Black": "#4f7a3a",
+    "Metal": "#8a6a45",
+    "LightBrown": "#6b4a2e",
+    "DarkBrown": "#4a331f",
+    "Gold": "#e9f59a"
+   },
+   "attachments": [
+    {
+     "file": "acc/staff_fernwarden.glb",
+     "bone": "Wrist.R",
+     "offset": [
+      0.0,
+      -0.9,
+      0.05
+     ]
+    },
+    {
+     "file": "acc/fern_belt.glb",
+     "bone": "Hips",
+     "offset": [
+      0.18,
+      0.0,
+      0.05
+     ]
+    }
+   ],
+   "clips": {
+    "idle": {
+     "clip": "CharacterArmature|Idle",
+     "variants": [
+      "CharacterArmature|Idle_Neutral"
+     ],
+     "after": 8
+    },
+    "walk": {
+     "clip": "CharacterArmature|Walk"
+    },
+    "run": {
+     "clip": "CharacterArmature|Run"
+    },
+    "jump": {
+     "clip": "CharacterArmature|Idle_Neutral",
+     "procedural": "jump_arc"
+    },
+    "victory": {
+     "clip": "CharacterArmature|Wave",
+     "then_clip": "CharacterArmature|Idle_Neutral",
+     "procedural": "jump_arc"
+    },
+    "defeat": {
+     "clip": "CharacterArmature|Death",
+     "hold": true
+    },
+    "hit": {
+     "clip": "CharacterArmature|HitRecieve",
+     "variants": [
+      "CharacterArmature|HitRecieve_2"
+     ],
+     "alternate": true
+    },
+    "greet": {
+     "clip": "CharacterArmature|Wave"
+    },
+    "dance": {
+     "clip": "CharacterArmature|Kick_Left",
+     "variants": [
+      "CharacterArmature|Kick_Right"
+     ],
+     "alternate": true,
+     "procedural": "dance_kicks"
+    },
+    "anger": {
+     "clip": "CharacterArmature|Kick_Right"
+    },
+    "leave": {
+     "procedural": "shrink"
+    }
+   }
+  },
+  "fluierar": {
+   "kind": "human",
+   "model": "man_farmer.glb",
+   "rotationY": 180,
+   "scale": 0.92,
+   "height": 1.7,
+   "pose": "CharacterArmature|Idle",
+   "palette": {
+    "LightBlue": "#2c3e66",
+    "Brown": "#9a6b3f",
+    "Brown2": "#6b4a2e",
+    "Beige": "#e8eef7"
+   },
+   "attachments": [
+    {
+     "file": "acc/hat_stormwhistler.glb",
+     "bone": "Head",
+     "offset": [
+      0.0,
+      0.12,
+      0.0
+     ]
+    },
+    {
+     "file": "acc/whistle.glb",
+     "bone": "Neck",
+     "offset": [
+      0.0,
+      -0.2,
+      0.0
+     ]
+    },
+    {
+     "file": "acc/glove_feather.glb",
+     "bone": "Wrist.L",
+     "offset": [
+      0.0,
+      -0.04,
+      0.0
+     ]
+    }
+   ],
+   "clips": {
+    "idle": {
+     "clip": "CharacterArmature|Idle",
+     "variants": [
+      "CharacterArmature|Idle_Neutral"
+     ],
+     "after": 8
+    },
+    "walk": {
+     "clip": "CharacterArmature|Walk"
+    },
+    "run": {
+     "clip": "CharacterArmature|Run"
+    },
+    "jump": {
+     "clip": "CharacterArmature|Idle_Neutral",
+     "procedural": "jump_arc"
+    },
+    "victory": {
+     "clip": "CharacterArmature|Wave",
+     "then_clip": "CharacterArmature|Idle_Neutral",
+     "procedural": "jump_arc"
+    },
+    "defeat": {
+     "clip": "CharacterArmature|Death",
+     "hold": true
+    },
+    "hit": {
+     "clip": "CharacterArmature|HitRecieve",
+     "variants": [
+      "CharacterArmature|HitRecieve_2"
+     ],
+     "alternate": true
+    },
+    "greet": {
+     "clip": "CharacterArmature|Wave"
+    },
+    "dance": {
+     "clip": "CharacterArmature|Kick_Left",
+     "variants": [
+      "CharacterArmature|Kick_Right"
+     ],
+     "alternate": true,
+     "procedural": "dance_kicks"
+    },
+    "anger": {
+     "clip": "CharacterArmature|Kick_Right"
+    },
+    "leave": {
+     "procedural": "shrink"
+    }
+   }
+  },
+  "spuza": {
+   "kind": "animal",
+   "model": "fox.glb",
+   "rotationY": 180,
+   "scale": 0.34,
+   "height": 1.0,
+   "pose": "Idle",
+   "palette": {
+    "Main": "#3a3330",
+    "Main_Light": "#f27a50",
+    "Grey": "#2a2420",
+    "Eyes": "#ffb14a"
+   },
+   "attachments": [
+    {
+     "file": "acc/fox_collar.glb",
+     "bone": "Neck3",
+     "offset": [
+      0.0,
+      -0.1,
+      0.0
+     ]
+    },
+    {
+     "file": "acc/fox_ember.glb",
+     "bone": "Tail6",
+     "offset": [
+      0.0,
+      -0.1,
+      0.12
+     ]
+    }
+   ],
+   "clips": {
+    "idle": {
+     "clip": "Idle",
+     "variants": [
+      "Idle_2",
+      "Eating"
+     ],
+     "after": 6
+    },
+    "walk": {
+     "clip": "Walk"
+    },
+    "run": {
+     "clip": "Gallop"
+    },
+    "jump": {
+     "clip": "Jump_ToIdle",
+     "moving": "Gallop_Jump"
+    },
+    "victory": {
+     "clip": "Jump_ToIdle",
+     "repeat": 2,
+     "procedural": "spin360"
+    },
+    "defeat": {
+     "clip": "Idle_2_HeadLow",
+     "then_clip": "Death",
+     "hold": true
+    },
+    "hit": {
+     "clip": "Idle_HitReact_Left",
+     "variants": [
+      "Idle_HitReact_Right"
+     ],
+     "alternate": true
+    },
+    "greet": {
+     "clip": "Idle_2_HeadLow"
+    },
+    "dance": {
+     "clip": "Jump_ToIdle",
+     "procedural": "spin"
+    },
+    "anger": {
+     "clip": "Attack"
+    },
+    "leave": {
+     "procedural": "shrink"
+    }
+   }
+  },
+  "lanuta": {
+   "kind": "animal",
+   "model": "alpaca.glb",
+   "rotationY": 180,
+   "scale": 0.31,
+   "height": 1.7,
+   "pose": "Idle",
+   "palette": {
+    "Main": "#f2f0ff",
+    "Main_Light": "#f2f0ff",
+    "Main_Dark": "#b9a6e0",
+    "Muzzle": "#b9a6e0",
+    "Hooves": "#6b6f80"
+   },
+   "attachments": [
+    {
+     "file": "acc/alpaca_scarf.glb",
+     "bone": "Neck1",
+     "offset": [
+      0.0,
+      0.05,
+      0.04
+     ],
+     "rotation": [
+      25,
+      0,
+      0
+     ]
+    },
+    {
+     "file": "acc/windmill.glb",
+     "bone": "Torso2",
+     "offset": [
+      0.0,
+      0.2,
+      -0.1
+     ]
+    }
+   ],
+   "clips": {
+    "idle": {
+     "clip": "Idle",
+     "variants": [
+      "Idle_2",
+      "Eating"
+     ],
+     "after": 6
+    },
+    "walk": {
+     "clip": "Walk"
+    },
+    "run": {
+     "clip": "Gallop"
+    },
+    "jump": {
+     "clip": "Jump_toIdle",
+     "moving": "Gallop_Jump"
+    },
+    "victory": {
+     "clip": "Jump_toIdle"
+    },
+    "defeat": {
+     "clip": "Death",
+     "hold": true
+    },
+    "hit": {
+     "clip": "Idle_HitReact_Left",
+     "variants": [
+      "Idle_HitReact_Right"
+     ],
+     "alternate": true
+    },
+    "greet": {
+     "clip": "Idle_Headlow"
+    },
+    "dance": {
+     "clip": "Jump_toIdle",
+     "repeat": 2
+    },
+    "anger": {
+     "clip": "Attack_Headbutt"
+    },
+    "leave": {
+     "procedural": "shrink"
+    }
+   }
+  },
+  "hoinara": {
+   "kind": "rider",
+   "model": "horse.glb",
+   "rotationY": 180,
+   "scale": 0.38,
+   "height": 2.4,
+   "pose": "Idle",
+   "palette": {
+    "Main": "#7a4f2c",
+    "Main_Light": "#7a4f2c",
+    "Main_Dark": "#5a3b22",
+    "Hair": "#2a1810"
+   },
+   "attachments": [
+    {
+     "file": "acc/saddle_claystrider.glb",
+     "bone": "Torso2",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "file": "acc/saddlebags.glb",
+     "bone": "Torso2",
+     "offset": [
+      0.0,
+      -0.4,
+      -0.65
+     ]
+    }
+   ],
+   "rider": {
+    "model": "woman_adventurer_ride.glb",
+    "scale": 0.9,
+    "bone": "Torso2",
+    "saddle": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pose": "CharacterArmature|Ride",
+    "arm_bones": [
+     "Abdomen",
+     "Torso",
+     "Chest",
+     "Neck",
+     "Head",
+     "Shoulder.L",
+     "UpperArm.L",
+     "LowerArm.L",
+     "Wrist.L",
+     "Index1.L",
+     "Index2.L",
+     "Index3.L",
+     "Index4.L",
+     "Middle1.L",
+     "Middle2.L",
+     "Middle3.L",
+     "Middle4.L",
+     "Ring1.L",
+     "Ring2.L",
+     "Ring3.L",
+     "Ring4.L",
+     "Pinky1.L",
+     "Pinky2.L",
+     "Pinky3.L",
+     "Pinky4.L",
+     "Thumb1.L",
+     "Thumb2.L",
+     "Thumb3.L",
+     "Shoulder.R",
+     "UpperArm.R",
+     "LowerArm.R",
+     "Wrist.R",
+     "Index1.R",
+     "Index2.R",
+     "Index3.R",
+     "Index4.R",
+     "Middle1.R",
+     "Middle2.R",
+     "Middle3.R",
+     "Middle4.R",
+     "Ring1.R",
+     "Ring2.R",
+     "Ring3.R",
+     "Ring4.R",
+     "Pinky1.R",
+     "Pinky2.R",
+     "Pinky3.R",
+     "Pinky4.R",
+     "Thumb1.R",
+     "Thumb2.R",
+     "Thumb3.R"
+    ],
+    "palette": {
+     "LightGreen": "#cf9a5a",
+     "Green": "#6f7a46",
+     "White": "#e8d8b0"
+    },
+    "attachments": [
+     {
+      "file": "acc/compass.glb",
+      "bone": "Hips",
+      "offset": [
+       0.2,
+       0.0,
+       0.08
+      ]
+     }
+    ]
+   },
+   "clips": {
+    "idle": {
+     "clip": "Idle",
+     "rider": "CharacterArmature|Ride",
+     "variants": [
+      "Idle_2",
+      "Eating"
+     ],
+     "after": 6
+    },
+    "walk": {
+     "clip": "Walk",
+     "rider": "CharacterArmature|Ride"
+    },
+    "run": {
+     "clip": "Gallop",
+     "rider": "CharacterArmature|Ride"
+    },
+    "jump": {
+     "clip": "Gallop_Jump",
+     "rider": "CharacterArmature|Ride"
+    },
+    "victory": {
+     "clip": "Attack_Kick",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|Wave"
+    },
+    "defeat": {
+     "clip": "Idle_Headlow",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|HitRecieve_2"
+    },
+    "hit": {
+     "clip": "Idle_HitReact_Left",
+     "variants": [
+      "Idle_HitReact_Right"
+     ],
+     "alternate": true,
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|HitRecieve"
+    },
+    "greet": {
+     "clip": "Idle",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|Wave"
+    },
+    "dance": {
+     "clip": "Jump_toIdle",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|Wave"
+    },
+    "anger": {
+     "clip": "Attack_Kick",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|Punch_Right"
+    },
+    "leave": {
+     "procedural": "shrink",
+     "rider": "CharacterArmature|Ride"
+    }
+   }
+  },
+  "vestitor": {
+   "kind": "rider",
+   "model": "horse_white.glb",
+   "rotationY": 180,
+   "scale": 0.38,
+   "height": 3.0,
+   "pose": "Idle",
+   "palette": {},
+   "attachments": [
+    {
+     "file": "acc/saddle_tideherald.glb",
+     "bone": "Torso2",
+     "offset": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "rider": {
+    "model": "man_adventurer_ride.glb",
+    "scale": 0.9,
+    "bone": "Torso2",
+    "saddle": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pose": "CharacterArmature|Ride",
+    "arm_bones": [
+     "Abdomen",
+     "Torso",
+     "Chest",
+     "Neck",
+     "Head",
+     "Shoulder.L",
+     "UpperArm.L",
+     "LowerArm.L",
+     "Wrist.L",
+     "Index1.L",
+     "Index2.L",
+     "Index3.L",
+     "Index4.L",
+     "Middle1.L",
+     "Middle2.L",
+     "Middle3.L",
+     "Middle4.L",
+     "Ring1.L",
+     "Ring2.L",
+     "Ring3.L",
+     "Ring4.L",
+     "Pinky1.L",
+     "Pinky2.L",
+     "Pinky3.L",
+     "Pinky4.L",
+     "Thumb1.L",
+     "Thumb2.L",
+     "Thumb3.L",
+     "Shoulder.R",
+     "UpperArm.R",
+     "LowerArm.R",
+     "Wrist.R",
+     "Index1.R",
+     "Index2.R",
+     "Index3.R",
+     "Index4.R",
+     "Middle1.R",
+     "Middle2.R",
+     "Middle3.R",
+     "Middle4.R",
+     "Ring1.R",
+     "Ring2.R",
+     "Ring3.R",
+     "Ring4.R",
+     "Pinky1.R",
+     "Pinky2.R",
+     "Pinky3.R",
+     "Pinky4.R",
+     "Thumb1.R",
+     "Thumb2.R",
+     "Thumb3.R"
+    ],
+    "palette": {
+     "Green": "#2f6fae",
+     "LightGreen": "#5eb0f2"
+    },
+    "attachments": [
+     {
+      "file": "acc/flag_tideherald.glb",
+      "bone": "Wrist.R",
+      "offset": [
+       0.0,
+       -0.6,
+       0.0
+      ]
+     },
+     {
+      "file": "acc/conch_horn.glb",
+      "bone": "Hips",
+      "offset": [
+       -0.2,
+       -0.05,
+       0.05
+      ]
+     }
+    ]
+   },
+   "clips": {
+    "idle": {
+     "clip": "Idle",
+     "rider": "CharacterArmature|Ride",
+     "variants": [
+      "Idle_2",
+      "Eating"
+     ],
+     "after": 6
+    },
+    "walk": {
+     "clip": "Walk",
+     "rider": "CharacterArmature|Ride"
+    },
+    "run": {
+     "clip": "Gallop",
+     "rider": "CharacterArmature|Ride"
+    },
+    "jump": {
+     "clip": "Gallop_Jump",
+     "rider": "CharacterArmature|Ride"
+    },
+    "victory": {
+     "clip": "Attack_Kick",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|Wave"
+    },
+    "defeat": {
+     "clip": "Idle_Headlow",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|HitRecieve_2"
+    },
+    "hit": {
+     "clip": "Idle_HitReact_Left",
+     "variants": [
+      "Idle_HitReact_Right"
+     ],
+     "alternate": true,
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|HitRecieve"
+    },
+    "greet": {
+     "clip": "Idle",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|Wave"
+    },
+    "dance": {
+     "clip": "Jump_toIdle",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|Wave"
+    },
+    "anger": {
+     "clip": "Attack_Kick",
+     "rider": "CharacterArmature|Ride",
+     "arms": "CharacterArmature|Punch_Right"
+    },
+    "leave": {
+     "procedural": "shrink",
+     "rider": "CharacterArmature|Ride"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "shopOdds": {
+  "3": [75, 25, 0, 0, 0],
+  "4": [60, 30, 10, 0, 0],
+  "5": [45, 40, 15, 0, 0],
+  "6": [30, 43, 25, 2, 0],
+  "7": [22, 38, 32, 8, 0],
+  "8": [15, 32, 35, 15, 3],
+  "9": [10, 25, 36, 21, 8]
+ },
+ "poolSize": {"4": 12, "5": 9},
+ "species": {
+  "morisca": {
+   "cost": 2, "types": ["vant"], "role": "channeler",
+   "hp": 545, "attack": 46, "cadence": 8, "reach": 3, "power": 148,
+   "effect": "direct", "forms": ["morisca", "vartejor"],
+   "names": ["Morișcă", "Vârtejor"], "moves": ["Rafală de Pene", "Vârtej de Panglici"]
+  },
+  "musetel": {
+   "cost": 3, "types": ["mugur"], "role": "channeler",
+   "hp": 690, "attack": 51, "cadence": 9, "reach": 2, "power": 185,
+   "effect": "drain", "forms": ["musetel", "tamaduar"],
+   "names": ["Mușețel", "Tămăduar"], "moves": ["Abur de Mușețel", "Sorb de Sunătoare"]
+  },
+  "iacel": {
+   "cost": 4, "types": ["lut"], "role": "guard",
+   "hp": 940, "attack": 65, "cadence": 11, "reach": 1, "power": 145,
+   "effect": "shield", "forms": ["iacel", "muntiac"],
+   "names": ["Iăcel", "Muntiac"], "moves": ["Pas de Lut", "Terasele Muntelui"]
+  },
+  "cuptoras": {
+   "cost": 4, "types": ["jar"], "role": "striker",
+   "hp": 640, "attack": 64, "cadence": 9, "reach": 3, "power": 178,
+   "effect": "splash", "forms": ["cuptoras", "furnalis"],
+   "names": ["Cuptoraș", "Furnalis"], "moves": ["Cărbune Aruncat", "Gura Furnalului"]
+  },
+  "cerbunar": {
+   "cost": 5, "types": ["mugur", "vant"], "role": "guard",
+   "hp": 1030, "attack": 68, "cadence": 11, "reach": 1, "power": 140,
+   "effect": "grove_guard", "forms": ["cerbunar", "carpazoar"],
+   "names": ["Cerbunar", "Carpazoar"], "moves": ["Bolta Crângului", "Coroana Codrului"]
+  },
+  "leviaval": {
+   "cost": 5, "types": ["val"], "role": "channeler",
+   "hp": 735, "attack": 60, "cadence": 10, "reach": 3, "power": 209,
+   "effect": "tidal_splash", "forms": ["leviaval", "thalazur"],
+   "names": ["Leviaval", "Thalazur"], "moves": ["Cerc de Maree", "Spirala Abisului"]
+  }
+ },
+ "strengths": {"vant": {"mugur": 1.3, "fulger": 0.77, "lut": 0.77}},
+ "abilities": {
+  "grove_guard": {"kind": "shieldAround", "radius": 1, "portion": 0.12,
+   "description": "Completează scutul până la 12% din PV maximi pentru sine și aliații la 1 hexagon."},
+  "tidal_splash": {"kind": "splash", "radius": 2, "portion": 0.30,
+   "description": "Daune de zonă de 30% la până la 2 hexagoane de țintă."}
+ }
+}

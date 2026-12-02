@@ -1,0 +1,683 @@
+ro,en
+Mușchiel,Mossnail
+Ferigel,Fernshell
+Codrumel,Thicketshell
+Rădăcini Însetate,Thirsty Roots
+Sorb de Sevă,Sap Slurp
+Codru Flămând,Hungry Grove
+Jărăluș,Cinderbug
+Jarcorn,Emberhorn
+Vulcorn,Vulcanhorn
+Scânteie de Antenă,Antenna Spark
+Izbitură cu Corn,Horn Slam
+Erupție de Aripi,Wing Eruption
+Coralici,Coralhog
+Recifon,Reefhog
+Atolarh,Atollarch
+Ghem de Coral,Coral Curl
+Zid de Recif,Reef Wall
+Fortăreața Mareei,Tidal Fortress
+Strigăfulg,Lampowl
+Tunestrig,Stormowl
+Rază de Felinar,Lantern Beam
+Ochi de Furtună,Storm Eye
+Bursucel,Pebbadger
+Bursolit,Cragbadger
+Ghearele-Scut,Shield Claws
+Zid de Granit,Granite Wall
+Zbârnel,Zipwing
+Fulgerzbor,Boltwing
+Săgeată de Cupru,Copper Dart
+Zigzag Fulgerător,Lightning Zigzag
+Stârcel,Dripheron
+Marestârc,Rainheron
+Picătură Chemată,Summoned Droplet
+Ploaie Senină,Calm Rain
+Spinoc,Quillet
+Toxispin,Toxiquill
+Țepi Scuturați,Shaken Quills
+Coamă Otrăvită,Poisoned Mane
+Morișcă,Pinwhirl
+Vârtejor,Gustwhirl
+Rafală de Pene,Feather Gust
+Vârtej de Panglici,Ribbon Vortex
+Mușețel,Chamomoss
+Tămăduar,Herbloom
+Abur de Mușețel,Chamomile Mist
+Sorb de Sunătoare,St. John's Wort Sip
+Iăcel,Yaklet
+Muntiac,Cragyak
+Pas de Lut,Clay Step
+Terasele Muntelui,Mountain Terraces
+Cuptoraș,Kilnchick
+Furnalis,Furnacefowl
+Cărbune Aruncat,Coal Toss
+Gura Furnalului,Furnace Mouth
+Cerbunar,Grovehart
+Carpazoar,Carpathart
+Bolta Crângului,Grove Canopy
+Coroana Codrului,Forest Crown
+Leviaval,Tideviathan
+Thalazur,Thalazure
+Cerc de Maree,Tidal Ring
+Spirala Abisului,Abyssal Spiral
+Mugur,Bud
+Venin,Venom
+Jar,Ember
+Val,Tide
+Fulger,Bolt
+Lut,Clay
+Vânt,Gale
+Gardian,Guardian
++18% PV pentru Gardieni,+18% HP for Guardians
++18% PV cu 2 familii diferite,+18% HP with 2 different families
+Atacator,Striker
++16% atac pentru Atacatori,+16% attack for Strikers
++16% atac cu 2 familii diferite,+16% attack with 2 different families
+Canalizator,Channeler
++21% putere pentru Canalizatori,+21% power for Channelers
++21% putere cu 2 familii diferite,+21% power with 2 different families
+Scut de 18% din PV maximi.,Shield worth 18% of max HP.
+Completează scutul până la 12% din PV maximi pentru sine și aliații la 1 hexagon.,Tops up the shield to 12% of max HP for self and allies within 1 hex.
+Daune de zonă de 30% la până la 2 hexagoane de țintă.,30% area damage within 2 hexes of the target.
+Vindecă 38% din daunele provocate.,Heals 38% of damage dealt.
+Daune de zonă de 40% în jurul țintei.,40% area damage around the target.
+Fără efect suplimentar.,No extra effect.
+Boabă de Leac,Remedy Bean
+"Vindecă 22% PV sub 50% din viață, o dată pe rundă.","Heals 22% HP below 50% health, once per round."
+Rouă Lină,Gentle Dew
+"Vindecă 4% PV la fiecare 2,4 secunde.",Heals 4% HP every 2.4 seconds.
+Tăciune,Firebrand
++24% daune pentru abilitățile de Jar.,+24% damage for Ember abilities.
+Perlă de Mare,Sea Pearl
++24% daune pentru abilitățile de Val.,+24% damage for Tide abilities.
+Gheară Iute,Nimble Talon
+Interval mai scurt cu 18% între atacuri.,Attack interval 18% shorter.
+Tu,You
+Rundă neutră,Neutral round
+economie,economy
+nivel,leveling
+Fereastră 1280×720,Window 1280×720
+Fereastră 1366×768,Window 1366×768
+Fereastră 1600×900,Window 1600×900
+Fereastră 1920×1080,Window 1920×1080
+Ecran complet,Fullscreen
+Etapa %s · Pregătire,Stage %s · Planning
+Etapa %s · Pregătire · rundă neutră,Stage %s · Planning · neutral round
+models.json: %d erori. %s,models.json: %d errors. %s
+Evoluție: %s,Evolution: %s
+Nivel %d · încă o unitate pe tablă,Level %d · one more unit on the board
+Luptă cu %s,Fight vs %s
+Etapa %s · Nivel %d,Stage %s · Level %d
+Partidă nouă · Etapa %s,New game · Stage %s
+imun,immune
++%d scut,+%d shield
+Victorie,Victory
+Înfrângere,Defeat
+Remiză,Draw
+Ai învins adversarul neutru.,You defeated the neutral opponent.
+%s pierde %d PV.,%s loses %d HP.
+Pierzi %d PV.,You lose %d HP.
+Venit: %d bază + %d dobândă + %d serie + %d victorie = %d aur,Income: %d base + %d interest + %d streak + %d win = %d gold
+Rundă neutră: alege un obiect (1–3).,Neutral round: pick an item (1–3).
++%d XP la începutul rundei următoare,+%d XP at the start of the next round
+Continuă la %s  ·  Spațiu,Continue to %s  ·  Space
+Locul %d din %d,Place %d of %d
+Ai câștigat partida!,You won the match!
+Ai fost eliminat în %s.,You were eliminated in %s.
+Clasament final:,Final standings:
+câștigător,winner
+eliminat în %s,eliminated in %s
+eliminat %s,eliminated %s
+Partidă nouă  ·  Spațiu,New game  ·  Space
+Alege un hexagon cu o unitate pentru obiect.,Pick a hex with a unit for the item.
+Poți așeza unități doar pe jumătatea ta.,You can only place units on your own half.
+%s  %s  (forma %d/%d),%s  %s  (form %d/%d)
+Tip: %s · Rol: %s (%s) · cost %d,Type: %s · Role: %s (%s) · cost %d
+PV %d/%d · atac %d · putere %d · rază %d · cadență %d,HP %d/%d · attack %d · power %d · range %d · cadence %d
+Pe rang:,By rank:
+  %s %s %s: PV %d · atac %d · putere %d%s,  %s %s %s: HP %d · attack %d · power %d%s
+Abilitate: %s (%s) — %s,Ability: %s (%s) — %s
+Obiect: %s — %s,Item: %s — %s
+Față de țintă: %s,Versus target: %s
+%s contra %s,%s vs %s
+%s atacă: %s,%s attacks: %s
+Slab la: %s,Weak to: %s
+Imun la: %s,Immune to: %s
+▲ Echipa ta,▲ Your team
+■ Adversar,■ Opponent
+Țintă curentă: %s,Current target: %s
+Trage sau clic-clic (săgeți + Enter) pentru a muta · E vinde (%d aur),Drag or click-click (arrows + Enter) to move · E sells (%d gold)
+neutru,neutral
+super eficient,advantage
+puțin eficient,disadvantage
+Setări · O,Settings · O
+Trage sau clic-clic: mută  ·  săgeți + Enter: tablă  ·  Tab: butoane  ·  D reroll  ·  F XP  ·  E vinde  ·  Spațiu luptă  ·  Esc anulează  ·  ▲ ai tăi  ■ adversari,Drag or click-click: move  ·  arrows + Enter: board  ·  Tab: buttons  ·  D reroll  ·  F XP  ·  E sell  ·  Space fight  ·  Esc cancel  ·  ▲ yours  ■ opponents
+LUPTĂ,FIGHT
+Spațiu,Space
+Sari lupta · S,Skip fight · S
+★ evoluție,★ evolves
+Jucători,Players
+Vezi tabla lui %s,View %s's board
+Tabla ta,Your board
+Vizitezi tabla lui %s,Visiting %s's board
+Înapoi la tabla ta · Esc,Back to your board · Esc
+Tabla lui %s · %d/%d unități,%s's board · %d/%d units
+Sinergii: %s,Synergies: %s
+Niciuna,None
+Tabla este goală.,The board is empty.
+Rând %d · col. %d,Row %d · col. %d
+  %s · nv %d,  %s · lv %d
+"Clic, apoi clic pe o unitate.","Click, then click a unit."
+Clic sau Enter pe o unitate,Click or press Enter on a unit
+Echipezi în pregătire,Equip during planning
+Inventar,Inventory
+gol,empty
+Pregătire,Planning
+Luptă,Fight
+Rezultat,Result
+Final,Final
+%s · adversar %s,%s · opponent %s
+%d s rămase,%d s left
+Control manual,Manual control
+Alege un obiect,Choose an item
+Mod de joc,Match mode
+Partidă standard,Standard Match
+Antrenament,Training
+Pe tablă %d/%d  ·  Bancă %d/%d,On board %d/%d  ·  Bench %d/%d
+Tablă %d/%d,Board %d/%d
+%d loc liber,%d free slot
+%d locuri libere,%d free slots
+Nivel %d,Level %d
+XP max,XP max
+Deblochează,Unlock
+Blochează,Lock
+Cumperi %d XP cu %d aur.,Buy %d XP for %d gold.
+Magazin nou pentru %d aur.,New shop for %d gold.
+"Magazin, XP și reroll: doar în pregătire","Shop, XP and reroll: planning only"
+Magazinul rămâne același în runda următoare.,The shop stays the same next round.
+Magazinul se reînnoiește în runda următoare.,The shop refreshes next round.
+Viteză %d× · V,Speed %d× · V
+Șanse: %s,Odds: %s
+vândut,sold
+stoc %d/%d,stock %d/%d
+Cumperi cu clic sau Enter.,Buy with a click or Enter.
+Setări,Settings
+Volum,Volume
+Fereastră,Window
+Limbă,Language
+"Intensitatea efectelor (scântei, raze, străluciri)","Effects intensity (sparks, beams, glows)"
+"Mișcarea camerei (apropiere și tremur în luptă)","Camera motion (fight zoom and shake)"
+Închide · O / Esc,Close · O / Esc
+Vândut,Sold
+Doar în pregătire,Planning only
+Lipsesc %d ●,Missing %d ●
+Banca e plină,Bench is full
+XP doar în pregătire,XP: planning only
+Nivel maxim,Max level
+XP: lipsesc %d ●,XP: missing %d ●
+Reroll doar în pregătire,Reroll: planning only
+Reroll: lipsesc %d ●,Reroll: missing %d ●
+lupta e în curs,fight in progress
+după rezultat,after the result
+tabla e goală!,board is empty!
+Magazinul este deschis în pregătire.,The shop is open during planning.
+Alege o ofertă din magazin.,Pick an offer from the shop.
+Aur insuficient.,Not enough gold.
+Banca este plină.,The bench is full.
+A evoluat în {}.,Evolved into {}.
+{} a intrat în bancă.,{} joined the bench.
+Așteaptă faza de pregătire.,Wait for the planning phase.
+Ai nevoie de {} aur pentru reroll.,You need {} gold to reroll.
+Magazin reîmprospătat.,Shop refreshed.
+Ofertele sunt păstrate pentru runda următoare.,Offers are kept for the next round.
+Magazin deblocat.,Shop unlocked.
+Ai atins nivelul maxim.,You reached the maximum level.
+Ai nevoie de {} aur pentru XP.,You need {} gold for XP.
+Nivel {}. Poți adăuga o unitate.,Level {}. You can add a unit.
+Pozițiile se schimbă în pregătire.,Positions change during planning.
+Poziție nevalidă.,Invalid position.
+Unitatea nu mai este aici.,The unit is no longer here.
+Tabla e plină. Cumpără XP pentru a urca în nivel.,The board is full. Buy XP to level up.
+Poți vinde în pregătire.,You can sell during planning.
+Selectează o unitate.,Select a unit.
+{} vândut pentru {} aur.,{} sold for {} gold.
+Poți echipa obiecte în pregătire.,You can equip items during planning.
+Selectează un obiect și o creatură.,Select an item and a creature.
+{} echipat pe {}.,{} equipped on {}.
+Runda este deja în desfășurare.,The round is already underway.
+Lupta cu {} a început.,The fight against {} has started.
+Nu ai de ales niciun obiect.,You have no item to choose.
+Alege unul dintre cele trei obiecte.,Pick one of the three items.
+{} ales.,{} chosen.
+Încheie întâi lupta.,Finish the fight first.
+Alege un obiect din cele trei.,Pick one of the three items.
+Runda {}. Pregătire.,Round {}. Planning.
+Rezumatul luptei  ▾,Battle summary  ▾
+Ascunde rezumatul  ▴,Hide summary  ▴
+Nicio unitate eliminată.,No units knocked out.
+Prima eliminare · %s,First knockout · %s
+Prima eliminare · %s → %s,First knockout · %s → %s
+Daune efective · PV pierdute de ținte,Effective damage · HP lost by targets
+■ Adversari,■ Opponents
+Cronometru în pauză,Timer paused
+Închide · Esc,Close · Esc
+Nivel maxim · %d locuri pe tablă,Max level · %d board slots
+Nivelul %d · %d aur,Level %d · %d gold
+Locuri pe tablă %d → %d,Board slots %d → %d
+Mai trebuie %d aur pentru nivel.,Need %d more gold to level up.
+Șanse la oferte noi · după cost,New offer odds by cost
+Nv. %d · %s,Lv. %d · %s
+Epică,Epic
+Legendară,Legendary
+Copii ★ deținute · %d/%d,Owned ★ copies · %d/%d
+Achiziția completează evoluția în %s %s.,Buying completes the evolution into %s %s.
+După achiziție · %d/%d copii ★,After buying · %d/%d ★ copies
+Banca e plină · evoluția permite cumpărarea.,Bench is full · you can buy to evolve.
+Cumpără · %d ●,Buy · %d ●
+Inspectează oferta,Inspect offer
+Acțiune necunoscută: {}.,Unknown action: {}.
+Lipsește argumentul {} pentru {}.,Missing argument {} for {}.
+Acțiunea nu e permisă în această fază.,This action is not allowed in the current phase.
+Timpul fazei a expirat.,The phase timer has run out.
+Ai fost eliminat din partidă.,You have been eliminated from the match.
+Intenție veche sau repetată.,Old or repeated request.
+Argumente invalide.,Invalid arguments.
+Acțiune nepermisă online.,This action is not available online.
+Doar gazda poate porni partida.,Only the host can start the match.
+Partida a început deja.,The match has already started.
+Partida nu a început.,The match has not started yet.
+Camera e plină.,The room is full.
+Camera e închisă.,The room is closed.
+Nu ai un loc în această cameră.,You have no seat in this room.
+Trimite întâi hello.,Send hello first.
+Ai trimis deja hello.,You have already sent hello.
+Mesaj necunoscut.,Unknown message.
+Ești deja într-o cameră.,You are already in a room.
+Serverul are prea multe camere.,The server has too many rooms.
+Cod necunoscut sau partida a început.,"Unknown code, or the match has already started."
+Prea multe coduri greșite. Încearcă peste un minut.,Too many wrong codes. Try again in a minute.
+Nu ești într-o cameră.,You are not in a room.
+Camera s-a închis.,The room has closed.
+Serverul are altă versiune: {},The server has a different version: {}
+Serverul folosește alt protocol: {},The server uses a different protocol: {}
+Datele jocului diferă de cele ale serverului.,The game data differs from the server's.
+"Poreclă invalidă: 1–16 caractere, litere, cifre, spațiu, - sau _.","Invalid nickname: 1-16 characters, letters, digits, space, - or _."
+Sesiunea nu mai există.,The session no longer exists.
+Partida online s-a încheiat.,The online game is over.
+Partidă online · Etapa %s · Pregătire,Online game · Stage %s · Planning
+Gata. Se așteaptă ceilalți jucători.,Ready. Waiting for the other players.
+Server online (adresă:port),Online server (address:port)
+Joacă online,Play online
+Poreclă,Nickname
+Camere private de până la 8 jucători; locurile goale devin boți.,Private rooms for up to 8 players; empty seats become bots.
+Creează cameră,Create room
+Intră cu cod,Join with code
+COD,CODE
+Adresa serverului se schimbă în Setări.,The server address is changed in Settings.
+Închide,Close
+Codul are 6 caractere.,The code has 6 characters.
+Se conectează la %s:%d…,Connecting to %s:%d…
+Cameră privată,Private room
+Copiază codul,Copy code
+Trimite codul prietenilor. Locurile goale devin boți la start.,Send the code to your friends. Empty seats become bots at the start.
+Gata,Ready
+Pornește,Start
+Părăsește camera,Leave room
+Nu sunt gata,Not ready
+%s (tu),%s (you)
+deconectat,disconnected
+om · gata,human · ready
+om,human
+Bot automat,Bot
+automat,bot
+— loc liber —,— free seat —
+gol · bot la start,empty · bot at start
+Cod copiat.,Code copied.
+Conexiunea s-a închis.,The connection was closed.
+Conexiune pierdută · reîncerc (%d s),Connection lost · retrying (%d s)
+Online · cameră %s · ping %s,Online · room %s · ping %s
+Nu mă pot conecta la serverul %s:%d.,Cannot connect to the server %s:%d.
+Conexiunea cu serverul s-a pierdut.,The connection to the server was lost.
+Conexiunea cu serverul s-a pierdut și n-a putut fi refăcută.,The connection to the server was lost and could not be restored.
+Conexiunea s-a pierdut. Se reconectează…,The connection was lost. Reconnecting…
+Nu ești într-o partidă online.,You are not in an online game.
+Se așteaptă începutul rundei următoare.,Waiting for the next round to start.
+Sinergii,Synergies
+Sinergiile lui %s,%s's synergies
+mai lipsesc %d,%d more needed
+treaptă maximă,max tier
+%d familii: %s,%d families: %s
+Familii care dau sinergia,Families that give this synergy
++18% PV,+18% HP
++34% PV,+34% HP
++16% atac,+16% attack
++30% atac,+30% attack
++21% putere,+21% power
++38% putere,+38% power
++60% putere,+60% power
+"regenerare 3% din PV la 2,4 s",regenerates 3% HP every 2.4 s
+"regenerare 5% din PV la 2,4 s",regenerates 5% HP every 2.4 s
++10% PV,+10% HP
++20% PV,+20% HP
++12% atac,+12% attack
++15% putere,+15% power
+atacuri cu 10% mai rapide,attacks 10% faster
+scut la start: 12% din PV,starts with a 12% HP shield
++30 mană la start,+30 mana at start
+Ac de Pin,Pine Needle
++8% atac.,+8% attack.
+Scoică,River Shell
++10% PV.,+10% HP.
+Picătură de Rouă,Dew Drop
++15 mană la start.,+15 mana at start.
+Așchie de Cremene,Flint Chip
++10% putere.,+10% power.
+Pană Ușoară,Light Feather
+Interval cu 6% mai scurt între atacuri.,Attack interval 6% shorter.
+Colț Dublu,Twin Fang
++30% atac.,+30% attack.
+Carapace de Râu,River Carapace
++40% PV.,+40% HP.
+Izvor Adânc,Deep Spring
++45 mană la start.,+45 mana at start.
+Cremene Vie,Living Flint
++40% putere.,+40% power.
+Scoarță Spinoasă,Thorned Bark
+Întoarce 25% din daunele atacurilor simple primite.,Reflects 25% of the damage taken from basic attacks.
+Dinte Setos,Thirsty Tooth
+Vindecă 18% din daunele atacurilor simple date.,Heals 18% of the damage dealt by basic attacks.
+Lamă de Vânt,Windblade
++15% atac și interval cu 8% mai scurt.,+15% attack and attack interval 8% shorter.
+Mantie de Ceață,Mist Mantle
+Scut la start de 20% din PV.,Starts with a shield worth 20% of HP.
+Floare de Zori,Dawn Blossom
++30 mană la start și interval cu 6% mai scurt.,+30 mana at start and attack interval 6% shorter.
+Ghindă Vie,Living Acorn
++24% daune pentru abilitățile de Mugur.,+24% damage for Bud abilities.
+Unitatea are deja 3 obiecte.,The unit already holds 3 items.
+{} și {} s-au combinat în {} pe {}.,{} and {} combined into {} on {}.
+Componente,Components
+Obiecte complete,Complete items
+Rețete,Recipes
+Rețete (R),Recipes (R)
+Două componente pe aceeași unitate se combină într-un obiect complet. Cel mult 3 obiecte pe unitate.,Two components on the same unit combine into a complete item. At most 3 items per unit.
+R sau Esc închide,R or Esc closes
+Combinare: %s + %s → %s,Combine: %s + %s → %s
+Se echipează: %s (%d/%d obiecte),Equips: %s (%d/%d items)
+Târgul nu e deschis.,The market is not open.
+Alegerile încep după previzualizare.,Picks start after the preview.
+Nu e fereastra ta.,It is not your window.
+Ai ales deja.,You have already picked.
+Alege o unitate de pe masă.,Pick a unit from the table.
+Unitatea a fost deja aleasă.,That unit has already been picked.
+{} nu a încăput în bancă și a fost vândut pentru {} aur.,{} did not fit on the bench and was sold for {} gold.
+vândută,sold
+Târgul,Market
+Previzualizare,Preview
+Fereastra %d/%d · alege o unitate,Window %d/%d · pick a unit
+Fereastra %d/%d,Window %d/%d
+alege…,picking…
+Clic pe o unitate în fereastra ta (sau tastele 1–9). Componenta ei intră în inventar.,Click a unit in your window (or press keys 1–9). Its component goes to your inventory.
+Așteaptă fereastra ta. Alegerile celorlalți apar pe masă.,Wait for your window. The others' picks show on the table.
+Târgul · previzualizare,Market · preview
+Târgul · fereastra %d/%d,Market · window %d/%d
+Etapa %s · Târgul,Stage %s · Market
+Comoară Mică,Small Hoard
+Izvor de Aur,Golden Spring
+Lecție Grăbită,Hasty Lesson
+Ochi Ager,Keen Eye
+Cămară Plină,Full Pantry
+Ploaie după Secetă,Rain After Drought
+Cufăr cu Unelte,Toolchest
+Pământ Bun,Good Earth
+Spade Ascuțite,Sharp Blades
+Scut de Răchită,Wicker Shield
+Cerneală Veche,Old Ink
+Rădăcini Adânci,Deep Roots
+Inimă de Element,Heart of Element
+Inimă de %s,Heart of %s
+Prieten Nou,New Friend
+Scară de Lemn,Wooden Ladder
++10 aur acum,+10 gold now
++1 aur la începutul fiecărei runde,+1 gold at the start of every round
++8 XP acum,+8 XP now
+Primul reroll din fiecare rundă e gratuit,The first reroll of every round is free
+Dobânda maximă crește cu 2,Maximum interest grows by 2
++1 aur la fiecare înfrângere,+1 gold after every defeat
+2 componente acum,2 components now
+"PV ×1,08 pentru toate unitățile",HP ×1.08 for all units
+"Atac ×1,12 pentru Atacatori",Attack ×1.12 for Strikers
+"PV ×1,15 pentru Gardieni",HP ×1.15 for Guards
+"Putere ×1,15 pentru Canalizatori",Power ×1.15 for Channelers
++20 PV pentru tine,+20 HP for you
++1 la numărarea unui element tras la ofertare,+1 to the count of an element drawn when offered
++1 la numărarea elementului %s,+1 to the %s element count
+O unitate ★ de costul maxim deblocat la nivelul tău,A ★ unit of the highest cost unlocked at your level
+Fiecare XP cumpărat dă +1 XP,Every XP purchase gives +1 XP
+luptă,combat
+sinergie,synergy
+Etapa %s · Pacte,Stage %s · Pacts
+Etapa %s · Alege un pact,Stage %s · Choose a pact
+Pacte · alege unul,Pacts · choose one
+Pact ales: %s,Pact chosen: %s
+Reroll pacte · D,Reroll pacts · D
+Reroll folosit,Reroll used
+"Schimbă toate cele 3 pacte, o singură dată.","Replaces all 3 pacts, once."
+Ai ales. Se așteaptă ceilalți jucători.,Chosen. Waiting for the other players.
+Click sau 1–3 pentru a alege. La expirare se alege primul.,Click or press 1–3 to choose. On timeout the first one is taken.
+Pactele tale,Your pacts
+Pacte:,Pacts:
+Venit: %d bază + %d dobândă + %d serie + %d victorie + %d pacte = %d aur,Income: %d base + %d interest + %d streak + %d win + %d pacts = %d gold
+Pactele nu sunt deschise.,Pacts are not open.
+Nu ai de ales un pact.,You have no pact to choose.
+Ai ales deja un pact.,You have already chosen a pact.
+Alege unul dintre pacte.,Choose one of the pacts.
+Pacte noi.,New pacts.
+Ai folosit deja reroll-ul pactelor.,You have already used the pact reroll.
+Pact ales.,Pact chosen.
+Avatar,Avatar
+Lămpaș cu picioare,Walking lamp
+Ghindă cu glugă,Hooded acorn
+Felinar de hârtie,Paper lantern
+Piatră cu mușchi,Mossy stone
+Serie de %d victorii: +%d aur în runda următoare,Streak of %d wins: +%d gold next round
+Serie de %d înfrângeri: +%d aur în runda următoare,Streak of %d losses: +%d gold next round
+Calitate grafică,Graphics quality
+Scăzută,Low
+Medie,Medium
+Înaltă,High
+Repornește,Restart
+Rendererul se schimbă doar la pornire. Repornește jocul pentru a aplica presetarea.,The renderer only changes at startup. Restart the game to apply the preset.
+Schimbă pactul,Reroll this pact
+Schimbat,Rerolled
+"Schimbă doar acest pact, o singură dată.","Replaces only this pact, once."
+Alege pactul de schimbat.,Choose the pact to reroll.
+Ai schimbat deja acest pact.,You have already rerolled this pact.
+Nu mai sunt alte pacte de oferit.,There are no other pacts to offer.
+Pact nou.,New pact.
+Coifel,Wombrick
+Glodar,Clodcharger
+Năvălut,Mudrammer
+Dropiță,Bustling
+Zburlan,Puffguard
+Vijelar,Galewall
+Săltărel,Kindlehop
+Arșițar,Duneblaze
+Lorel,Lullaris
+Amurglor,Duskloris
+Spumel,Skimfin
+Săgeval,Tidelance
+Coif Izbit,Helm Bump
+Plăci de Glod,Mud Plates
+Năvala Bulgărilor,Clod Stampede
+Pene Zburlite,Ruffled Feathers
+Rozeta Albă,White Rosette
+Zidul Vijeliei,Squall Wall
+Nisip Încins,Hot Sand
+Lovitura Arșiței,Scorching Kick
+Boare Amorțitoare,Numbing Breath
+Ceața Amurgului,Dusk Fog
+Salt peste Val,Wave Skip
+Lance de Spumă,Foam Lance
+Completează scutul până la 8% din PV maximi pentru sine și aliații la 1 hexagon.,Tops up the shield to 8% of max HP for self and allies within 1 hex.
+Efecte sonore,Sound effects
+Muzică,Music
+Tabla nu se schimbă în timpul luptei.,The board stays locked during combat.
+Unitățile de pe tablă se vând după luptă.,Units on the board can be sold after combat.
+Unitățile de pe tablă se echipează după luptă.,Units on the board can be equipped after combat.
+{} a intrat în bancă. Evoluează după luptă.,{} joined the bench. It evolves after combat.
+Închis până la pregătire,Closed until planning
+XP: închis până la pregătire,XP: closed until planning
+Reroll: închis până la pregătire,Reroll: closed until planning
+În luptă: cumpărăturile merg în bancă,Combat: buys go to the bench
+Rețete · R,Recipes · R
+%s (cu %s),%s (with %s)
+Intră în: %s,Goes into: %s
+Rețetă: %s + %s,Recipe: %s + %s
+"Trage pe o unitate sau clic, apoi clic pe ea.","Drag onto a unit, or click it and then the unit."
+Clic: cumpără · clic dreapta: detalii,Click: buy · right-click: details
+Ajutor · F1,Help · F1
+Taste,Keys
+Trage / clic-clic,Drag / click-click
+mută o unitate sau echipează un obiect,move a unit or equip an item
+Clic pe o ofertă,Click an offer
+cumpără,buy
+Clic dreapta pe o ofertă,Right-click an offer
+detaliile ofertei,offer details
+Clic dreapta pe un loc liber,Right-click an empty spot
+mută avatarul,move the avatar
+Săgeți + Enter,Arrows + Enter
+cursorul pe tablă și bancă,cursor on the board and bench
+trece prin butoane,cycle through the buttons
+magazin nou (reroll),new shop (reroll)
+cumpără XP,buy XP
+blochează magazinul,lock the shop
+vinde unitatea aleasă sau de sub cursor,sell the selected or hovered unit
+luptă / continuă,fight / continue
+viteza luptei · sari lupta,fight speed · skip the fight
+alege recompensa,pick the reward
+rețetele,recipes
+costul unităților de pe tablă,cost of the units on the board
+acest ecran,this screen
+anulează / închide,cancel / close
+unitățile tale / ale adversarului,your units / the opponent's units
+Pacte,Pacts
+"Text de luptă (cifre de daună și numele abilităților)","Combat text (damage numbers and ability names)"
+"Complet","Full"
+"Redus","Reduced"
+"Oprit","Off"
+Dobândă +%d ● pe rundă,Interest +%d ● per round
++%d la %d ●,+%d at %d ●
+Dobânda e la maxim.,Interest is at the maximum.
+Vinde · +%d ●,Sell · +%d ●
+Vinde · +%d ● (E sau trage pe magazin),Sell · +%d ● (E or drag onto the shop)
+preț %d ●,price %d ●
+Atac,Attack
+Putere,Power
+Ai %d loc liber pe tablă,You have %d free slot on the board
+Ai %d locuri libere pe tablă,You have %d free slots on the board
+PV,HP
+rază %d · cadență %d,range %d · cadence %d
+Pactul,Pact
+"Târgul: toți aleg pe rând, în ordinea PV-ului (cel mai mic întâi), câte o unitate de pe cerc. Clic pe o unitate în fereastra ta o ia; vine cu o componentă.","The Market: everyone picks in turn, lowest HP first, one unit from the ring. Click a unit during your window to take it; it comes with a component."
+"Pactul: alegi unul din 3, iar bonusul ține toată partida. Tastele 1–3 aleg; sub fiecare card, „Schimbă pactul” îl înlocuiește o singură dată.","The Pact: choose one of 3; its bonus lasts the whole match. Keys 1–3 choose; under each card, “Reroll this pact” replaces it once."
+Cumpărarea în luptă,Buying in combat
+"Magazinul rămâne deschis și în luptă: ce cumperi ajunge în bancă, iar tabla se schimbă abia în pregătire.","The shop stays open during combat: what you buy goes to the bench, and the board only changes in planning."
+Cumpărare,Buying
+Clic pe un card din magazin îl cumpără; unitatea ajunge în bancă. Clic dreapta pe card: detalii. Costul e culoarea ramei și cifra din bijuterie.,Click a shop card to buy it; the unit goes to your bench. Right-click a card for details. Cost is the frame colour and the number in the gem.
+Plasare,Placing
+Trage unitatea din bancă pe tablă. Câte unități ții pe tablă arată „Tablă n/m” și crește cu nivelul.,Drag the unit from the bench onto the board. “Board n/m” shows how many units you can field; it grows with your level.
+Unitățile cu același element sau rol dau bonusuri la praguri. Punctele sunt pragurile; cel auriu e treapta activă. Clic pe un rând: detalii.,Units that share an element or role give bonuses at thresholds. The dots are the thresholds; the gold one is the active tier. Click a row for details.
+Obiecte și rețete,Items and recipes
+"Trage un obiect pe o unitate ca să-l echipezi. Două componente se combină într-un obiect complet; R arată rețetele, cu ce ai deja evidențiat.","Drag an item onto a unit to equip it. Two components combine into a finished item; R shows the recipes, with what you already own highlighted."
+Dobândă,Interest
+"Aurul ținut aduce dobândă: +1 ● la fiecare 10 ● păstrate până la runda următoare, cel mult 5. Monedele de lângă aur arată câte ai.","Saved gold earns interest: +1 ● for every 10 ● kept until the next round, up to 5. The coins next to your gold show how many you have."
+Serie,Streak
+Victoriile la rând (sau înfrângerile la rând) aduc aur în plus în runda următoare. Simbolul de lângă aur arată seria și bonusul.,Consecutive wins (or consecutive losses) bring extra gold next round. The symbol next to your gold shows the streak and its bonus.
+Sinergie,Synergy
+Prag,Threshold
+Rețetă,Recipe
+Târg,Market
+"Bonus al echipei când ții pe tablă mai multe unități cu același element sau rol. Se vede în stânga, ca icon cu număr.",A team bonus when you field several units that share an element or role. Shown on the left as an icon with a number.
+Numărul de unități la care o sinergie urcă o treaptă. Punctele din panou sunt pragurile; cel auriu e treapta activă.,The number of units at which a synergy moves up a tier. The dots in the panel are the thresholds; the gold one is the active tier.
+"Două componente se combină într-un obiect complet. R deschide lista rețetelor, cu componentele pe care le ai evidențiate.","Two components combine into a finished item. R opens the recipe list, with the components you own highlighted."
+"Rundă de alegere comună, la începutul etapelor 3–6: pe rând, în ordinea PV-ului, fiecare ia o unitate cu o componentă.","A shared picking round at the start of stages 3–6: in turn, lowest HP first, everyone takes a unit with a component."
+"La 2-1, 3-2 și 4-2 alegi un pact din 3. Bonusul ține toată partida; fiecare pact se poate schimba o singură dată.","At 2-1, 3-2 and 4-2 you choose one of 3 pacts. The bonus lasts the whole match; each pact can be rerolled once."
+Victorii sau înfrângeri la rând. De la 2 în sus aduc aur în plus în runda următoare.,Wins or losses in a row. From 2 up they bring extra gold next round.
+"+1 ● la fiecare 10 ● păstrate până la runda următoare, cel mult 5. Monedele de lângă aur arată câte ai.","+1 ● for every 10 ● kept until the next round, up to 5. The coins next to your gold show how many you have."
+Cost și culoare,Cost and colour
+"Costul (1–5 ●) e prețul unității. Culoarea ramei îl arată: gri 1, verde 2, albastru 3, mov 4, galben 5; cifra e și în bijuterie.","Cost (1–5 ●) is a unit's price. The frame colour shows it: grey 1, green 2, blue 3, purple 4, yellow 5; the number is also in the gem."
+Glosar,Glossary
+Indicii pentru începători,Beginner hints
+Resetează indiciile,Reset hints
+Am înțeles,Got it
+Indiciile vor apărea din nou.,Hints will appear again.
+Însoțitor,Companion
+Alege-ți însoțitorul,Choose your companion
+Alege,Choose
+Ales,Chosen
+Străjera Ferigilor,Fernwarden
+Fluierarul Furtunii,Stormwhistler
+Vulpița Spuză,Coalbrush
+Lânuța de Nor,Cloudfleece
+Hoinara de Lut,Claystrider
+Vestitorul Mareei,Tideherald
+îmblânzitoare,tamer
+îmblânzitor,tamer
+animal,animal
+călăreață,rider
+călăreț,rider
+"mută însoțitorul, pe tablă sau pe platformă","move the companion, on the board or the platform"
+însoțitorul: salut · dans · supărare,companion: greet · dance · anger
+Camera urmărește însoțitorul (la zoom),Camera follows the companion (when zoomed)
+Rotița · clic mijloc tras,Wheel · middle-drag
+zoom spre cursor · panoramare,zoom to cursor · pan
+Home · dublu clic mijloc,Home · double middle-click
+cadrul implicit al camerei,default camera view
+Lupta lui %s nu se poate vedea.,%s's fight can't be watched.
+Lupta ta: %s,Your fight: %s
+Lupta ta: în desfășurare,Your fight: in progress
+Câștigă echipa neutră,The neutral team wins
+%s câștigă,%s wins
+Lupta lui %s · se încarcă…,%s's fight · loading…
+Lupta lui %s cu echipa neutră,%s's fight against the neutral team
+Lupta lui %s cu %s,%s's fight against %s
+tine,you
+"tabla rivalului anterior · următor; în luptă, lupta lui","previous · next rival's board; in combat, their fight"
+Monștri,Monsters
+Etapa %s · Pregătire · monștri,Stage %s · Planning · monsters
+Rundă cu monștri,Monster round
+Ai învins monștrii.,You beat the monsters.
+Etapa 1: monștrii nu iau PV.,Stage 1: monsters take no HP.
+Etapa 1: fără venit de rundă.,Stage 1: no round income.
+Nivel %d la începutul rundei următoare,Level %d at the start of the next round
+Câștigă monștrii,The monsters win
+Lupta lui %s cu monștrii,%s's fight with the monsters
+Monstru · nu se cumpără,Monster · cannot be bought
+Jeleuș,Wobblet
+Ghimpuc,Thornblob
+Bureț,Spongecap
+Tentăcel,Tendrilet
+Bondărel,Bumbleplate
+Bătrânul Ciupercar,Elder Capstalk
+Coajă de Jeleu,Jelly Shell
+Ghimpi,Thornburst
+Nor de Spori,Spore Cloud
+Jet de Cerneală,Ink Jet
+Ac Zumzăitor,Buzzing Sting
+Pas de Uriaș,Giant's Stomp
+Daune de zonă de 40% la până la 2 hexagoane de țintă.,Area damage of 40% up to 2 hexes from the target.
+Pasiv: întoarce 20% din daunele atacurilor simple primite.,Passive: reflects 20% of the damage taken from basic attacks.
+Nu ai globuri de cules.,You have no orbs to collect.
+Alege un glob de pe tablă.,Pick an orb on the board.
+Globul a fost deja cules.,That orb has already been collected.
+Ai cules {} aur.,You collected {} gold.
+Ai cules {}.,You collected {}.
+Globurile se culeg după luptă.,Orbs are collected after combat.
+Pradă: %d globuri pe tablă. Clic dreapta pe un glob: însoțitorul îl culege. Restul se culeg la Continuă.,Loot: %d orbs on the board. Right-click an orb: your companion picks it up. The rest are collected on Continue.
+Pradă: ai cules toate globurile.,Loot: you collected every orb.
+Globuri de pradă,Loot orbs
+"După o rundă cu monștri, globurile cad unde au murit monștrii: lutul dă aur, roua o componentă, chihlimbarul o unitate sau aur. Clic dreapta pe glob sau treci prin el ca să-l culegi; restul se culeg la Continuă.","After a monster round, orbs drop where the monsters died: clay gives gold, dew a component, amber a unit or gold. Right-click an orb or walk through it to pick it up; the rest are collected on Continue."
+Clic dreapta pe un glob,Right-click an orb
+însoțitorul merge și culege prada,your companion walks over and picks up the loot

@@ -1,0 +1,11 @@
+{
+  "name": "pfp",
+  "version": "1.5.0",
+  "private": true,
+  "scripts": {
+    "test:game": "node tools/test-game.cjs",
+    "test:net": "node tools/test-net.cjs",
+    "build:win": "node tools/build-win.cjs",
+    "build:server": "node tools/build-server.cjs"
+  }
+}

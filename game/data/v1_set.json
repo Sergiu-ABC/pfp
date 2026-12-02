@@ -1,0 +1,852 @@
+{
+ "calendar": {
+  "_comentariu": "Pasul A5 (docs/ARENA.md, „Calendarul v1”): etapa 1 are 3 runde cu monștri, apoi etapele de 6 (ultima lungime se repetă), cu runda 6 cu monștri. Etapa 1 nu are venit de rundă, XP pasiv sau PV pierdute; nivelul crește singur (levels). Partida pornește fără unități și fără componente: prima unitate și prima componentă vin de la Târgul de deschidere.",
+  "firstStage": 1,
+  "stages": [3, 6],
+  "pve": {"1": [1, 2, 3], "default": [6]},
+  "levels": {"1-1": 1, "1-2": 2, "2-1": 3},
+  "noIncomeStages": [1],
+  "noDamageStages": [1],
+  "planningSeconds": {"1": 20},
+  "startGold": 2,
+  "startComponents": false,
+  "startUnits": false
+ },
+ "market": {
+  "costs": {"1": [1], "3": [1, 2], "4": [2, 3], "5": [3, 4], "6": [4, 5]},
+  "extra": 1,
+  "perWindow": 2,
+  "previewMs": 4000,
+  "windowMs": 4000
+ },
+ "pacts": {
+  "rounds": [
+   "2-1",
+   "3-2",
+   "4-2"
+  ],
+  "offers": 3,
+  "botElementMin": 0.43,
+  "rerolls": 1,
+  "rerollMode": "each",
+  "ms": 20000,
+  "types": {
+   "economie": {
+    "color": "#e0b84a"
+   },
+   "luptă": {
+    "color": "#e0674f"
+   },
+   "sinergie": {
+    "color": "#6fb7e8"
+   }
+  },
+  "bots": {
+   "economie": {
+    "ids": [
+     "izvor_de_aur",
+     "camara_plina",
+     "comoara_mica",
+     "prieten_nou"
+    ],
+    "types": [
+     "economie",
+     "luptă",
+     "sinergie"
+    ]
+   },
+   "reroll": {
+    "ids": [
+     "ochi_ager",
+     "prieten_nou"
+    ],
+    "types": [
+     "luptă",
+     "economie",
+     "sinergie"
+    ]
+   },
+   "nivel": {
+    "ids": [
+     "scara_de_lemn",
+     "lectie_grabita",
+     "prieten_nou"
+    ],
+    "types": [
+     "economie",
+     "luptă",
+     "sinergie"
+    ]
+   }
+  },
+  "list": {
+   "comoara_mica": {
+    "label": "Comoară Mică",
+    "type": "economie",
+    "kind": "gold",
+    "glyph": "●",
+    "description": "+10 aur acum",
+    "offered": [
+     "2-1"
+    ],
+    "amount": 10
+   },
+   "izvor_de_aur": {
+    "label": "Izvor de Aur",
+    "type": "economie",
+    "kind": "goldPerRound",
+    "glyph": "◎",
+    "description": "+1 aur la începutul fiecărei runde",
+    "offered": [
+     "2-1",
+     "3-2"
+    ],
+    "amount": 1
+   },
+   "lectie_grabita": {
+    "label": "Lecție Grăbită",
+    "type": "economie",
+    "kind": "xp",
+    "glyph": "▲",
+    "description": "+8 XP acum",
+    "offered": [
+     "2-1"
+    ],
+    "amount": 8
+   },
+   "ochi_ager": {
+    "label": "Ochi Ager",
+    "type": "economie",
+    "kind": "freeReroll",
+    "glyph": "◉",
+    "description": "Primul reroll din fiecare rundă e gratuit",
+    "offered": [
+     "2-1",
+     "3-2"
+    ]
+   },
+   "camara_plina": {
+    "label": "Cămară Plină",
+    "type": "economie",
+    "kind": "interestMax",
+    "glyph": "■",
+    "description": "Dobânda maximă crește cu 2",
+    "offered": [
+     "2-1",
+     "3-2"
+    ],
+    "amount": 2
+   },
+   "ploaie_dupa_seceta": {
+    "label": "Ploaie după Secetă",
+    "type": "economie",
+    "kind": "lossGold",
+    "glyph": "▼",
+    "description": "+1 aur la fiecare înfrângere",
+    "offered": [
+     "2-1"
+    ],
+    "amount": 1
+   },
+   "cufar_cu_unelte": {
+    "label": "Cufăr cu Unelte",
+    "type": "luptă",
+    "kind": "components",
+    "glyph": "◆",
+    "description": "2 componente acum",
+    "offered": [
+     "2-1",
+     "3-2"
+    ],
+    "count": 2
+   },
+   "pamant_bun": {
+    "label": "Pământ Bun",
+    "type": "luptă",
+    "kind": "stats",
+    "glyph": "⬡",
+    "description": "PV ×1,08 pentru toate unitățile",
+    "offered": [
+     "3-2",
+     "4-2"
+    ],
+    "mult": {
+     "hp": 1.08
+    }
+   },
+   "spade_ascutite": {
+    "label": "Spade Ascuțite",
+    "type": "luptă",
+    "kind": "stats",
+    "glyph": "↑",
+    "description": "Atac ×1,12 pentru Atacatori",
+    "offered": [
+     "3-2",
+     "4-2"
+    ],
+    "role": "striker",
+    "mult": {
+     "attack": 1.12
+    }
+   },
+   "scut_de_rachita": {
+    "label": "Scut de Răchită",
+    "type": "luptă",
+    "kind": "stats",
+    "glyph": "◖",
+    "description": "PV ×1,15 pentru Gardieni",
+    "offered": [
+     "3-2",
+     "4-2"
+    ],
+    "role": "guard",
+    "mult": {
+     "hp": 1.15
+    }
+   },
+   "cerneala_veche": {
+    "label": "Cerneală Veche",
+    "type": "luptă",
+    "kind": "stats",
+    "glyph": "◇",
+    "description": "Putere ×1,15 pentru Canalizatori",
+    "offered": [
+     "3-2",
+     "4-2"
+    ],
+    "role": "channeler",
+    "mult": {
+     "power": 1.15
+    }
+   },
+   "radacini_adanci": {
+    "label": "Rădăcini Adânci",
+    "type": "luptă",
+    "kind": "playerHp",
+    "glyph": "♥",
+    "description": "+20 PV pentru tine",
+    "offered": [
+     "3-2",
+     "4-2"
+    ],
+    "amount": 20
+   },
+   "inima_de_element": {
+    "label": "Inimă de Element",
+    "type": "sinergie",
+    "kind": "elementBoost",
+    "glyph": "✦",
+    "description": "+1 la numărarea unui element tras la ofertare",
+    "offered": [
+     "3-2",
+     "4-2"
+    ],
+    "amount": 1
+   },
+   "prieten_nou": {
+    "label": "Prieten Nou",
+    "type": "sinergie",
+    "kind": "friend",
+    "glyph": "★",
+    "description": "O unitate ★ de costul maxim deblocat la nivelul tău",
+    "offered": [
+     "4-2"
+    ],
+    "rank": 1
+   },
+   "scara_de_lemn": {
+    "label": "Scară de Lemn",
+    "type": "economie",
+    "kind": "xpBonus",
+    "glyph": "∘",
+    "description": "Fiecare XP cumpărat dă +1 XP",
+    "offered": [
+     "2-1",
+     "3-2"
+    ],
+    "amount": 1
+   }
+  }
+ },
+ "species": {
+  "coifel": {
+   "cost": 1, "types": ["lut"], "role": "striker",
+   "hp": 570, "attack": 50, "cadence": 10, "reach": 1, "power": 115,
+   "effect": "shield", "forms": ["coifel", "glodar", "navalut"],
+   "names": ["Coifel", "Glodar", "Năvălut"], "moves": ["Coif Izbit", "Plăci de Glod", "Năvala Bulgărilor"]
+  },
+  "dropita": {
+   "cost": 1, "types": ["vant"], "role": "guard",
+   "hp": 590, "attack": 42, "cadence": 11, "reach": 1, "power": 95,
+   "effect": "adapost", "forms": ["dropita", "zburlan", "vijelar"],
+   "names": ["Dropiță", "Zburlan", "Vijelar"], "moves": ["Pene Zburlite", "Rozeta Albă", "Zidul Vijeliei"]
+  },
+  "saltarel": {
+   "cost": 2, "types": ["jar"], "role": "striker",
+   "hp": 650, "attack": 58, "cadence": 8, "reach": 1, "power": 130,
+   "effect": "splash", "forms": ["saltarel", "arsitar"],
+   "names": ["Săltărel", "Arșițar"], "moves": ["Nisip Încins", "Lovitura Arșiței"]
+  },
+  "lorel": {
+   "cost": 3, "types": ["venin"], "role": "channeler",
+   "hp": 620, "attack": 46, "cadence": 10, "reach": 3, "power": 175,
+   "effect": "splash", "forms": ["lorel", "amurglor"],
+   "names": ["Lorel", "Amurglor"], "moves": ["Boare Amorțitoare", "Ceața Amurgului"]
+  },
+  "spumel": {
+   "cost": 3, "types": ["val"], "role": "striker",
+   "hp": 660, "attack": 58, "cadence": 8, "reach": 2, "power": 165,
+   "effect": "direct", "forms": ["spumel", "sageval"],
+   "names": ["Spumel", "Săgeval"], "moves": ["Salt peste Val", "Lance de Spumă"]
+  }
+ },
+ "abilities": {
+  "adapost": {"kind": "shieldAround", "radius": 1, "portion": 0.08,
+   "description": "Completează scutul până la 8% din PV maximi pentru sine și aliații la 1 hexagon."}
+ },
+ "traits": {
+  "guard": {
+   "label": "Gardian",
+   "plural": "Gardieni",
+   "glyph": "⬡",
+   "kind": "role",
+   "stat": "hp",
+   "statLabel": "PV",
+   "factor": 1.18,
+   "description": "+18% PV pentru Gardieni",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "+18% PV",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "hp",
+       "factor": 1.18
+      }
+     ]
+    },
+    {
+     "count": 4,
+     "description": "+34% PV",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "hp",
+       "factor": 1.34
+      }
+     ]
+    }
+   ]
+  },
+  "striker": {
+   "label": "Atacator",
+   "plural": "Atacatori",
+   "glyph": "◆",
+   "kind": "role",
+   "stat": "attack",
+   "statLabel": "atac",
+   "factor": 1.16,
+   "description": "+16% atac pentru Atacatori",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "+16% atac",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "attack",
+       "factor": 1.16
+      }
+     ]
+    },
+    {
+     "count": 3,
+     "description": "+30% atac",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "attack",
+       "factor": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  "channeler": {
+   "label": "Canalizator",
+   "plural": "Canalizatori",
+   "glyph": "✦",
+   "kind": "role",
+   "stat": "power",
+   "statLabel": "putere",
+   "factor": 1.21,
+   "description": "+21% putere pentru Canalizatori",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "+21% putere",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "power",
+       "factor": 1.21
+      }
+     ]
+    },
+    {
+     "count": 4,
+     "description": "+38% putere",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "power",
+       "factor": 1.38
+      }
+     ]
+    },
+    {
+     "count": 6,
+     "description": "+60% putere",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "power",
+       "factor": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  "mugur": {
+   "label": "Mugur",
+   "plural": "Mugur",
+   "kind": "element",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "regenerare 3% din PV la 2,4 s",
+     "effects": [
+      {
+       "kind": "regen",
+       "every": 24,
+       "portion": 0.03
+      }
+     ]
+    },
+    {
+     "count": 3,
+     "description": "regenerare 5% din PV la 2,4 s",
+     "effects": [
+      {
+       "kind": "regen",
+       "every": 24,
+       "portion": 0.05
+      }
+     ]
+    }
+   ]
+  },
+  "val": {
+   "label": "Val",
+   "plural": "Val",
+   "kind": "element",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "+10% PV",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "hp",
+       "factor": 1.1
+      }
+     ]
+    },
+    {
+     "count": 3,
+     "description": "+20% PV",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "hp",
+       "factor": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  "venin": {
+   "label": "Venin",
+   "plural": "Venin",
+   "kind": "element",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "+12% atac",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "attack",
+       "factor": 1.12
+      }
+     ]
+    }
+   ]
+  },
+  "jar": {
+   "label": "Jar",
+   "plural": "Jar",
+   "kind": "element",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "+15% putere",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "power",
+       "factor": 1.15
+      }
+     ]
+    }
+   ]
+  },
+  "fulger": {
+   "label": "Fulger",
+   "plural": "Fulger",
+   "kind": "element",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "atacuri cu 10% mai rapide",
+     "effects": [
+      {
+       "kind": "stat",
+       "stat": "cadence",
+       "factor": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  "lut": {
+   "label": "Lut",
+   "plural": "Lut",
+   "kind": "element",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "scut la start: 12% din PV",
+     "effects": [
+      {
+       "kind": "shieldStart",
+       "portion": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  "vant": {
+   "label": "Vânt",
+   "plural": "Vânt",
+   "kind": "element",
+   "tiers": [
+    {
+     "count": 2,
+     "description": "+30 mană la start",
+     "effects": [
+      {
+       "kind": "manaStart",
+       "amount": 30
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "components": {
+  "ac": {
+   "label": "Ac de Pin",
+   "glyph": "↑",
+   "color": "#c9a46a",
+   "effects": [
+    {
+     "kind": "stats",
+     "mult": {
+      "attack": 1.08
+     }
+    }
+   ],
+   "description": "+8% atac."
+  },
+  "scoica": {
+   "label": "Scoică",
+   "glyph": "◖",
+   "color": "#8fb8d8",
+   "effects": [
+    {
+     "kind": "stats",
+     "mult": {
+      "hp": 1.1
+     }
+    }
+   ],
+   "description": "+10% PV."
+  },
+  "picatura": {
+   "label": "Picătură de Rouă",
+   "glyph": "∘",
+   "color": "#8fd8c0",
+   "effects": [
+    {
+     "kind": "manaStart",
+     "amount": 15
+    }
+   ],
+   "description": "+15 mană la start."
+  },
+  "cremene": {
+   "label": "Așchie de Cremene",
+   "glyph": "◇",
+   "color": "#d8a0d0",
+   "effects": [
+    {
+     "kind": "stats",
+     "mult": {
+      "power": 1.1
+     }
+    }
+   ],
+   "description": "+10% putere."
+  },
+  "pana": {
+   "label": "Pană Ușoară",
+   "glyph": "~",
+   "color": "#e8e0a0",
+   "effects": [
+    {
+     "kind": "cadence",
+     "factor": 0.94
+    }
+   ],
+   "description": "Interval cu 6% mai scurt între atacuri."
+  }
+ },
+ "items": {
+  "colt": {
+   "label": "Colț Dublu",
+   "glyph": "⇑",
+   "color": "#d9b27a",
+   "effects": [
+    {
+     "kind": "stats",
+     "mult": {
+      "attack": 1.3
+     }
+    }
+   ],
+   "description": "+30% atac."
+  },
+  "carapace": {
+   "label": "Carapace de Râu",
+   "glyph": "▣",
+   "color": "#6fa3c9",
+   "effects": [
+    {
+     "kind": "stats",
+     "mult": {
+      "hp": 1.4
+     }
+    }
+   ],
+   "description": "+40% PV."
+  },
+  "izvor": {
+   "label": "Izvor Adânc",
+   "glyph": "◉",
+   "color": "#5fd0b0",
+   "effects": [
+    {
+     "kind": "manaStart",
+     "amount": 45
+    }
+   ],
+   "description": "+45 mană la start."
+  },
+  "cremenevie": {
+   "label": "Cremene Vie",
+   "glyph": "◈",
+   "color": "#c586c0",
+   "effects": [
+    {
+     "kind": "stats",
+     "mult": {
+      "power": 1.4
+     }
+    }
+   ],
+   "description": "+40% putere."
+  },
+  "scoarta": {
+   "label": "Scoarță Spinoasă",
+   "glyph": "✢",
+   "color": "#9a7b55",
+   "effects": [
+    {
+     "kind": "thorns",
+     "portion": 0.25
+    }
+   ],
+   "description": "Întoarce 25% din daunele atacurilor simple primite."
+  },
+  "dinte": {
+   "label": "Dinte Setos",
+   "glyph": "▾",
+   "color": "#e06a6a",
+   "effects": [
+    {
+     "kind": "lifesteal",
+     "portion": 0.18
+    }
+   ],
+   "description": "Vindecă 18% din daunele atacurilor simple date."
+  },
+  "lama": {
+   "label": "Lamă de Vânt",
+   "glyph": "⟋",
+   "color": "#a8e0e8",
+   "effects": [
+    {
+     "kind": "stats",
+     "mult": {
+      "attack": 1.15
+     }
+    },
+    {
+     "kind": "cadence",
+     "factor": 0.92
+    }
+   ],
+   "description": "+15% atac și interval cu 8% mai scurt."
+  },
+  "mantie": {
+   "label": "Mantie de Ceață",
+   "glyph": "☁",
+   "color": "#b8c4d8",
+   "effects": [
+    {
+     "kind": "shieldStart",
+     "portion": 0.2
+    }
+   ],
+   "description": "Scut la start de 20% din PV."
+  },
+  "floare": {
+   "label": "Floare de Zori",
+   "glyph": "✿",
+   "color": "#f0b0c0",
+   "effects": [
+    {
+     "kind": "manaStart",
+     "amount": 30
+    },
+    {
+     "kind": "cadence",
+     "factor": 0.94
+    }
+   ],
+   "description": "+30 mană la start și interval cu 6% mai scurt."
+  },
+  "ghinda": {
+   "label": "Ghindă Vie",
+   "glyph": "●",
+   "color": "#8cc063",
+   "effects": [
+    {
+     "kind": "typeBoost",
+     "type": "mugur",
+     "factor": 1.24
+    }
+   ],
+   "description": "+24% daune pentru abilitățile de Mugur."
+  }
+ },
+ "recipes": [
+  {
+   "a": "ac",
+   "b": "ac",
+   "item": "colt"
+  },
+  {
+   "a": "scoica",
+   "b": "scoica",
+   "item": "carapace"
+  },
+  {
+   "a": "picatura",
+   "b": "picatura",
+   "item": "izvor"
+  },
+  {
+   "a": "cremene",
+   "b": "cremene",
+   "item": "cremenevie"
+  },
+  {
+   "a": "pana",
+   "b": "pana",
+   "item": "gheara"
+  },
+  {
+   "a": "ac",
+   "b": "scoica",
+   "item": "scoarta"
+  },
+  {
+   "a": "ac",
+   "b": "picatura",
+   "item": "dinte"
+  },
+  {
+   "a": "ac",
+   "b": "cremene",
+   "item": "taciune"
+  },
+  {
+   "a": "ac",
+   "b": "pana",
+   "item": "lama"
+  },
+  {
+   "a": "scoica",
+   "b": "picatura",
+   "item": "roua"
+  },
+  {
+   "a": "scoica",
+   "b": "cremene",
+   "item": "boaba"
+  },
+  {
+   "a": "scoica",
+   "b": "pana",
+   "item": "mantie"
+  },
+  {
+   "a": "picatura",
+   "b": "cremene",
+   "item": "perla"
+  },
+  {
+   "a": "picatura",
+   "b": "pana",
+   "item": "floare"
+  },
+  {
+   "a": "cremene",
+   "b": "pana",
+   "item": "ghinda"
+  }
+ ]
+}

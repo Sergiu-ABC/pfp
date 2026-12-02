@@ -1,0 +1,6 @@
+Poly Haven textures, CC0 1.0 Universal (https://polyhaven.com/license), downloaded 2026-11-26 at 1k JPG.
+- rock_face_03 (Dario Barresi, Rico Cilliers): https://polyhaven.com/a/rock_face_03
+- stone_brick_wall_001 (Dimitrios Savva, Rico Cilliers): https://polyhaven.com/a/stone_brick_wall_001
+- embedded_rock_floor (Dimitrios Savva): https://polyhaven.com/a/embedded_rock_floor
+Processing (PFP, step A1): diffuse desaturated to 20 %, contrast 0.85 and brightness normalized to a mean of 0.79
+(*_diff.jpg); OpenGL normal maps resized to 512 px (*_nor_gl.jpg). Roughness maps not used.

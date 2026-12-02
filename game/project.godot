@@ -1,0 +1,24 @@
+; PFP — jocul 3D. Regulile sunt portate din dist/arena (oracol) și verificate cu etaloane: vezi game/README.md.
+config_version=5
+
+[application]
+config/name="PFP"
+config/version="1.5.0"
+config/icon="res://icon.svg"
+config/description="Autobattler local pentru Windows"
+run/main_scene="res://scenes/boot.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+
+[internationalization]
+
+locale/fallback="ro"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+renderer/rendering_method="mobile"
+anti_aliasing/quality/msaa_3d=2

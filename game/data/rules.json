@@ -1,0 +1,583 @@
+{
+ "rules": {
+  "columns": 7,
+  "sideRows": 4,
+  "benchSize": 9,
+  "shopSize": 5,
+  "initialGold": 8,
+  "startingLevel": 3,
+  "maximumLevel": 9,
+  "xpPerRound": 2,
+  "xpPurchase": 4,
+  "xpCost": 4,
+  "rerollCost": 2,
+  "baseIncome": 5,
+  "interestStep": 10,
+  "maxInterest": 5,
+  "copiesToEvolve": 3,
+  "levelXp": {
+   "3": 6,
+   "4": 10,
+   "5": 16,
+   "6": 24,
+   "7": 36,
+   "8": 48
+  },
+  "shopOdds": {
+   "3": [
+    75,
+    25,
+    0
+   ],
+   "4": [
+    60,
+    30,
+    10
+   ],
+   "5": [
+    45,
+    40,
+    15
+   ],
+   "6": [
+    30,
+    45,
+    25
+   ],
+   "7": [
+    24,
+    41,
+    35
+   ],
+   "8": [
+    18,
+    38,
+    44
+   ],
+   "9": [
+    12,
+    34,
+    54
+   ]
+  },
+  "poolSize": {
+   "1": 24,
+   "2": 20,
+   "3": 16
+  },
+  "battleTickMs": 100,
+  "battleTicks": 240,
+  "moveTicks": 3,
+  "calendar": {
+   "firstStage": 2,
+   "roundsPerStage": 6
+  },
+  "evolution": {
+   "hp": 1.7,
+   "attack": 1.55,
+   "power": 1.65
+  },
+  "mana": {
+   "max": 100,
+   "castAt": 100,
+   "onAttack": 34,
+   "onHit": 10
+  },
+  "winBonus": 1,
+  "streakBonuses": [
+   {
+    "min": 2,
+    "bonus": 1
+   },
+   {
+    "min": 4,
+    "bonus": 1
+   },
+   {
+    "min": 5,
+    "bonus": 1
+   }
+  ],
+  "roundDamage": {
+   "base": 2,
+   "perStage": 2,
+   "perSurvivor": 1
+  },
+  "sell": {
+   "rankPenalty": 1,
+   "penaltyFromCost": 2
+  },
+  "rewards": {
+   "every": 2,
+   "remainder": 1,
+   "shift": 1,
+   "items": [
+    "boaba",
+    "roua",
+    "taciune",
+    "perla",
+    "gheara"
+   ]
+  },
+  "start": {
+   "board": [
+    {
+     "slot": 3,
+     "line": "coralici"
+    },
+    {
+     "slot": 18,
+     "line": "jaralus"
+    }
+   ],
+   "bench": [
+    {
+     "slot": 0,
+     "line": "musciel"
+    }
+   ],
+   "bag": [
+    "boaba",
+    "taciune"
+   ],
+   "shop": [
+    "coralici",
+    "coralici",
+    "musciel",
+    "strigafulg",
+    "jaralus"
+   ]
+  },
+  "player": {
+   "name": "Tu",
+   "color": "#f0cf8b",
+   "hp": 100
+  },
+  "rivals": [
+   {
+    "name": "Iris",
+    "color": "#cc94da"
+   },
+   {
+    "name": "Nox",
+    "color": "#76bcc8"
+   },
+   {
+    "name": "Sora",
+    "color": "#f6a778"
+   },
+   {
+    "name": "Mira",
+    "color": "#91c58d"
+   },
+   {
+    "name": "Orion",
+    "color": "#8da1f9"
+   },
+   {
+    "name": "Vale",
+    "color": "#d4ae82"
+   },
+   {
+    "name": "Ari",
+    "color": "#e792a4"
+   }
+  ],
+  "rivalHp": 100
+ },
+ "species": {
+  "musciel": {
+   "cost": 1,
+   "types": [
+    "mugur",
+    "venin"
+   ],
+   "role": "channeler",
+   "hp": 520,
+   "attack": 42,
+   "cadence": 10,
+   "reach": 2,
+   "power": 130,
+   "effect": "drain",
+   "forms": [
+    "musciel",
+    "ferigel",
+    "codrumel"
+   ],
+   "names": [
+    "Mușchiel",
+    "Ferigel",
+    "Codrumel"
+   ],
+   "moves": [
+    "Rădăcini Însetate",
+    "Sorb de Sevă",
+    "Codru Flămând"
+   ]
+  },
+  "jaralus": {
+   "cost": 1,
+   "types": [
+    "jar"
+   ],
+   "role": "striker",
+   "hp": 500,
+   "attack": 55,
+   "cadence": 9,
+   "reach": 2,
+   "power": 145,
+   "effect": "splash",
+   "forms": [
+    "jaralus",
+    "jarcorn",
+    "vulcorn"
+   ],
+   "names": [
+    "Jărăluș",
+    "Jarcorn",
+    "Vulcorn"
+   ],
+   "formTypes": {
+    "2": [
+     "jar",
+     "vant"
+    ]
+   },
+   "moves": [
+    "Scânteie de Antenă",
+    "Izbitură cu Corn",
+    "Erupție de Aripi"
+   ]
+  },
+  "coralici": {
+   "cost": 1,
+   "types": [
+    "val"
+   ],
+   "role": "guard",
+   "hp": 660,
+   "attack": 46,
+   "cadence": 11,
+   "reach": 1,
+   "power": 105,
+   "effect": "shield",
+   "forms": [
+    "coralici",
+    "recifon",
+    "atolarh"
+   ],
+   "names": [
+    "Coralici",
+    "Recifon",
+    "Atolarh"
+   ],
+   "moves": [
+    "Ghem de Coral",
+    "Zid de Recif",
+    "Fortăreața Mareei"
+   ]
+  },
+  "strigafulg": {
+   "cost": 2,
+   "types": [
+    "fulger"
+   ],
+   "role": "channeler",
+   "hp": 515,
+   "attack": 48,
+   "cadence": 9,
+   "reach": 3,
+   "power": 170,
+   "effect": "direct",
+   "forms": [
+    "strigafulg",
+    "tunestrig"
+   ],
+   "names": [
+    "Strigăfulg",
+    "Tunestrig"
+   ],
+   "moves": [
+    "Rază de Felinar",
+    "Ochi de Furtună"
+   ]
+  },
+  "bursucel": {
+   "cost": 2,
+   "types": [
+    "lut"
+   ],
+   "role": "guard",
+   "hp": 740,
+   "attack": 55,
+   "cadence": 10,
+   "reach": 1,
+   "power": 115,
+   "effect": "shield",
+   "forms": [
+    "bursucel",
+    "bursolit"
+   ],
+   "names": [
+    "Bursucel",
+    "Bursolit"
+   ],
+   "moves": [
+    "Ghearele-Scut",
+    "Zid de Granit"
+   ]
+  },
+  "zbarnel": {
+   "cost": 2,
+   "types": [
+    "fulger"
+   ],
+   "role": "striker",
+   "hp": 555,
+   "attack": 56,
+   "cadence": 8,
+   "reach": 2,
+   "power": 138,
+   "effect": "splash",
+   "forms": [
+    "zbarnel",
+    "fulgerzbor"
+   ],
+   "names": [
+    "Zbârnel",
+    "Fulgerzbor"
+   ],
+   "moves": [
+    "Săgeată de Cupru",
+    "Zigzag Fulgerător"
+   ]
+  },
+  "starcel": {
+   "cost": 3,
+   "types": [
+    "val"
+   ],
+   "role": "channeler",
+   "hp": 660,
+   "attack": 54,
+   "cadence": 9,
+   "reach": 3,
+   "power": 196,
+   "effect": "drain",
+   "forms": [
+    "starcel",
+    "marestarc"
+   ],
+   "names": [
+    "Stârcel",
+    "Marestârc"
+   ],
+   "moves": [
+    "Picătură Chemată",
+    "Ploaie Senină"
+   ]
+  },
+  "spinoc": {
+   "cost": 3,
+   "types": [
+    "venin"
+   ],
+   "role": "guard",
+   "hp": 815,
+   "attack": 65,
+   "cadence": 11,
+   "reach": 2,
+   "power": 181,
+   "effect": "splash",
+   "forms": [
+    "spinoc",
+    "toxispin"
+   ],
+   "names": [
+    "Spinoc",
+    "Toxispin"
+   ],
+   "moves": [
+    "Țepi Scuturați",
+    "Coamă Otrăvită"
+   ]
+  }
+ },
+ "types": {
+  "mugur": {
+   "label": "Mugur",
+   "color": "#6fcf7e"
+  },
+  "venin": {
+   "label": "Venin",
+   "color": "#b87be0"
+  },
+  "jar": {
+   "label": "Jar",
+   "color": "#f27a50"
+  },
+  "val": {
+   "label": "Val",
+   "color": "#5eb0f2"
+  },
+  "fulger": {
+   "label": "Fulger",
+   "color": "#f6d84a"
+  },
+  "lut": {
+   "label": "Lut",
+   "color": "#cf9a5a"
+  },
+  "vant": {
+   "label": "Vânt",
+   "color": "#a9c3f7"
+  }
+ },
+ "strengths": {
+  "jar": {
+   "mugur": 1.3,
+   "val": 0.77,
+   "jar": 0.77
+  },
+  "val": {
+   "jar": 1.3,
+   "lut": 1.3,
+   "val": 0.77,
+   "mugur": 0.77
+  },
+  "mugur": {
+   "val": 1.3,
+   "lut": 1.3,
+   "mugur": 0.77,
+   "venin": 0.77,
+   "jar": 0.77,
+   "vant": 0.77
+  },
+  "venin": {
+   "mugur": 1.3,
+   "venin": 0.77,
+   "lut": 0.77
+  },
+  "fulger": {
+   "val": 1.3,
+   "vant": 1.3,
+   "fulger": 0.77,
+   "mugur": 0.77,
+   "lut": 0
+  },
+  "lut": {
+   "jar": 1.3,
+   "venin": 1.3,
+   "fulger": 1.3,
+   "mugur": 0.77,
+   "vant": 0
+  }
+ },
+ "traits": {
+  "guard": {
+   "label": "Gardian",
+   "plural": "Gardieni",
+   "glyph": "⬡",
+   "stat": "hp",
+   "statLabel": "PV",
+   "factor": 1.18,
+   "description": "+18% PV pentru Gardieni"
+  },
+  "striker": {
+   "label": "Atacator",
+   "plural": "Atacatori",
+   "glyph": "◆",
+   "stat": "attack",
+   "statLabel": "atac",
+   "factor": 1.16,
+   "description": "+16% atac pentru Atacatori"
+  },
+  "channeler": {
+   "label": "Canalizator",
+   "plural": "Canalizatori",
+   "glyph": "✦",
+   "stat": "power",
+   "statLabel": "putere",
+   "factor": 1.21,
+   "description": "+21% putere pentru Canalizatori"
+  }
+ },
+ "abilities": {
+  "shield": {
+   "kind": "shield",
+   "portion": 0.18,
+   "description": "Scut de 18% din PV maximi."
+  },
+  "drain": {
+   "kind": "drain",
+   "portion": 0.38,
+   "description": "Vindecă 38% din daunele provocate."
+  },
+  "splash": {
+   "kind": "splash",
+   "radius": 1,
+   "portion": 0.4,
+   "description": "Daune de zonă de 40% în jurul țintei."
+  },
+  "direct": {
+   "kind": "none",
+   "description": "Fără efect suplimentar."
+  }
+ },
+ "items": {
+  "boaba": {
+   "label": "Boabă de Leac",
+   "glyph": "●",
+   "color": "#7ac7f8",
+   "effect": {
+    "kind": "healBelow",
+    "threshold": 0.5,
+    "portion": 0.22
+   },
+   "description": "Vindecă 22% PV sub 50% din viață, o dată pe rundă."
+  },
+  "roua": {
+   "label": "Rouă Lină",
+   "glyph": "◈",
+   "color": "#9bd285",
+   "effect": {
+    "kind": "regen",
+    "every": 24,
+    "portion": 0.04
+   },
+   "description": "Vindecă 4% PV la fiecare 2,4 secunde."
+  },
+  "taciune": {
+   "label": "Tăciune",
+   "glyph": "◆",
+   "color": "#ef8f60",
+   "effect": {
+    "kind": "typeBoost",
+    "type": "jar",
+    "factor": 1.24
+   },
+   "description": "+24% daune pentru abilitățile de Jar."
+  },
+  "perla": {
+   "label": "Perlă de Mare",
+   "glyph": "♦",
+   "color": "#68b4f7",
+   "effect": {
+    "kind": "typeBoost",
+    "type": "val",
+    "factor": 1.24
+   },
+   "description": "+24% daune pentru abilitățile de Val."
+  },
+  "gheara": {
+   "label": "Gheară Iute",
+   "glyph": "✦",
+   "color": "#efd078",
+   "effect": {
+    "kind": "cadence",
+    "factor": 0.82
+   },
+   "description": "Interval mai scurt cu 18% între atacuri."
+  }
+ }
+}

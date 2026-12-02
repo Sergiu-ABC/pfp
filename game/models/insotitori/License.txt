@@ -1,0 +1,19 @@
+Modelele însoțitorilor (pasul C1): Quaternius, licența CC0 1.0 (domeniu public).
+https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0 Universal: autorul a renunțat la toate drepturile; modelele se pot folosi, modifica și distribui, chiar comercial, fără atribuire.
+Atribuirea de aici e totuși păstrată, din politețe și ca sursă.
+
+Fișier folosit          Pagina de pe poly.pizza (autor: Quaternius, licența „CC0 1.0”)              Pachet de origine
+fox.glb                 https://poly.pizza/m/Bc97C66HKi   (Fox)                                       Ultimate Animated Animal Pack
+alpaca.glb              https://poly.pizza/m/bCVFD48i2l   (Alpaca)                                    Ultimate Animated Animal Pack
+horse.glb               https://poly.pizza/m/qvTrSG9pZF   (Horse)                                     Ultimate Animated Animal Pack
+horse_white.glb         https://poly.pizza/m/bEdE4rmZy9   (White Horse)                               Ultimate Animated Animal Pack
+woman_medieval.glb      https://poly.pizza/m/y9KWOVG21R   („Hooded Adventurer”; plasele Medieval_*)   Ultimate Modular Women Pack
+woman_adventurer_ride.glb  din https://poly.pizza/m/ZwF0K7WBmu (Adventurer); original: models/insotitori/   Ultimate Modular Women Pack
+man_farmer.glb          https://poly.pizza/m/7pn3R6hPvE   (Farmer)                                    Ultimate Modular Men Pack
+man_adventurer_ride.glb din https://poly.pizza/m/5EGWBMpuXq (Adventurer); original: models/insotitori/ Ultimate Modular Men Pack
+
+Cele două fișiere „_ride” sunt modelele Adventurer cu un clip nou, „CharacterArmature|Ride” (poza de călare), adăugat de tools/generate_companions.py.
+Folderul acc/ conține accesoriile generate de același script (originale, proprii proiectului).
+Pachetele sunt de pe https://quaternius.com/ (Google Drive a răspuns „Quota exceeded” la descărcare; modelele s-au luat de pe poly.pizza, cu acordul utilizatorului).

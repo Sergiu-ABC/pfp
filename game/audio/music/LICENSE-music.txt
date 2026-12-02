@@ -1,0 +1,3 @@
+Muzica, ambele CC0 (OpenGameArt.org), fara obligatie de atribuire:
+- relax_background1.ogg: "relax_background1" de joaquinton, https://opengameart.org/content/relaxbackground1 (CC0)
+- fight_looped.wav: "Fast fight / battle music (looped)", muzica de Ville Nousiainen (Xythe / mutkanto), versiune buclata de XCVG, https://opengameart.org/content/fast-fight-battle-music-looped (CC0)

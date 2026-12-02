@@ -1,0 +1,3 @@
+HDRI-uri de la Poly Haven (https://polyhaven.com), licență CC0 (https://creativecommons.org/publicdomain/zero/1.0/).
+- kloofendal_48d_partly_cloudy_puresky_1k.hdr (1k): https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+- venice_sunset_1k.hdr (1k): https://polyhaven.com/a/venice_sunset

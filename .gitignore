@@ -1,0 +1,11 @@
+__pycache__/
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+spikes/arena-web/node_modules/
+spikes/arena-godot/.godot/
+game/.godot/
+build/
+game/override.cfg
+game/models/acc/*.import
